@@ -1,0 +1,38 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-01T10:05:05.089Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-26",
+        "summary": "In the Instagram Feed section on the Home page (frontend/src/pages/Home.tsx), replace all blank/placeholder image slots in every Instagram post card with the Zahra Creation logo image (frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png). Every card must display the logo instead of an empty or broken image. The logo should be displayed as a centered, object-contain image within the card's image area, styled consistently with the existing feminine cream/blush/sage green theme.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Home.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png",
+    "frontend/src/pages/Home.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

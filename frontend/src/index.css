@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        /* Soft feminine palette: cream, blush pink, sage green */
+        --background: 0.98 0.008 60;
+        --foreground: 0.22 0.02 35;
+        --card: 0.99 0.005 55;
+        --card-foreground: 0.22 0.02 35;
+        --popover: 0.99 0.005 55;
+        --popover-foreground: 0.22 0.02 35;
+        /* Primary: sage green */
+        --primary: 0.52 0.09 145;
+        --primary-foreground: 0.99 0.005 55;
+        /* Secondary: blush pink */
+        --secondary: 0.90 0.05 10;
+        --secondary-foreground: 0.22 0.02 35;
+        /* Muted: warm cream */
+        --muted: 0.95 0.015 65;
+        --muted-foreground: 0.50 0.02 40;
+        /* Accent: soft blush */
+        --accent: 0.93 0.04 12;
+        --accent-foreground: 0.22 0.02 35;
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.99 0 0;
+        --border: 0.88 0.02 50;
+        --input: 0.88 0.02 50;
+        --ring: 0.52 0.09 145;
+        --chart-1: 0.65 0.12 145;
+        --chart-2: 0.75 0.10 10;
+        --chart-3: 0.70 0.08 65;
+        --chart-4: 0.60 0.10 30;
+        --chart-5: 0.55 0.12 160;
+        /* Custom brand tokens */
+        --cream: 0.98 0.008 60;
+        --blush: 0.88 0.07 10;
+        --sage: 0.52 0.09 145;
+        --sage-light: 0.88 0.05 145;
+    }
+
+    .dark {
+        --background: 0.16 0.015 35;
+        --foreground: 0.95 0.01 55;
+        --card: 0.20 0.02 38;
+        --card-foreground: 0.95 0.01 55;
+        --popover: 0.18 0.02 36;
+        --popover-foreground: 0.95 0.01 55;
+        --primary: 0.65 0.10 145;
+        --primary-foreground: 0.16 0.015 35;
+        --secondary: 0.28 0.04 12;
+        --secondary-foreground: 0.95 0.01 55;
+        --muted: 0.25 0.02 38;
+        --muted-foreground: 0.65 0.01 50;
+        --accent: 0.32 0.06 12;
+        --accent-foreground: 0.95 0.01 55;
+        --destructive: 0.60 0.24 28;
+        --destructive-foreground: 0.95 0.01 55;
+        --border: 0.30 0.02 38;
+        --input: 0.30 0.02 38;
+        --ring: 0.65 0.10 145;
+        --chart-1: 0.65 0.12 145;
+        --chart-2: 0.75 0.10 10;
+        --chart-3: 0.70 0.08 65;
+        --chart-4: 0.60 0.10 30;
+        --chart-5: 0.55 0.12 160;
+    }
+
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Montserrat', system-ui, sans-serif;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+
+    .font-heading {
+        font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .font-body {
+        font-family: 'Montserrat', system-ui, sans-serif;
+    }
+
+    /* Crochet lace texture pattern */
+    .crochet-pattern {
+        background-image: radial-gradient(circle at 1px 1px, oklch(0.52 0.09 145 / 0.12) 1px, transparent 0);
+        background-size: 24px 24px;
+    }
+
+    .crochet-pattern-light {
+        background-image: radial-gradient(circle at 1px 1px, oklch(0.88 0.07 10 / 0.18) 1px, transparent 0);
+        background-size: 20px 20px;
+    }
+
+    /* Lace border decoration */
+    .lace-divider {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='20' viewBox='0 0 60 20'%3E%3Ccircle cx='10' cy='10' r='4' fill='none' stroke='%23B5C99A' stroke-width='1.5'/%3E%3Ccircle cx='30' cy='10' r='4' fill='none' stroke='%23B5C99A' stroke-width='1.5'/%3E%3Ccircle cx='50' cy='10' r='4' fill='none' stroke='%23B5C99A' stroke-width='1.5'/%3E%3Cline x1='14' y1='10' x2='26' y2='10' stroke='%23B5C99A' stroke-width='1'/%3E%3Cline x1='34' y1='10' x2='46' y2='10' stroke='%23B5C99A' stroke-width='1'/%3E%3C/svg%3E");
+        background-repeat: repeat-x;
+        background-position: center;
+        height: 20px;
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-in-the-instagram-feed-section-on-the-home-page-frontend-src-pages-home-tsx-replace-all-blank-placeholder-image-slots-in-every-instagram-post-card-with-the-zahra-creation-logo-image-frontend-public-assets-generated-zahra-creation-logo-dim-400x400-png-every-card-must-display-the-logo-instead-of-an-empty-or-broken-image-the-logo-should-be-displayed-as-a-centered-object-contain-image-within-the-card-s-image-area-styled-consistently-with-the-existing-feminine-cream-blush-sage-green-theme",
+      "featureTitle": "In the Instagram Feed section on the Home page (frontend/src/pages/Home.tsx), replace all blank/placeholder image slots in every Instagram post card with the Zahra Creation logo image (frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png). Every card must display the logo instead of an empty or broken image. The logo should be displayed as a centered, object-contain image within the card's image area, styled consistently with the existing feminine cream/blush/sage green theme.",
+      "files": [
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-26"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

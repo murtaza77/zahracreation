@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 17,
+  "summary": "Static HTML/CSS website for 'Zahra Creation' - a crochet business with feminine, warm aesthetic. Includes Home, About, Blog, and Contact pages with soft color palette (cream, blush pink, sage green), Google Fonts (Playfair Display + Montserrat), responsive design, and handmade crochet theme.",
+  "architectural_notes": [
+    "Multi-page website structure with separate HTML files for each section",
+    "Navigation links use target='_blank' to open pages in new windows",
+    "Single shared CSS file for all pages with Google Fonts integration",
+    "Responsive design using CSS media queries for mobile and desktop"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Zahra Creation brand logo — elegant script text 'Zahra Creation' on a soft cream background with delicate crochet yarn motif accents in blush pink and sage green (zahra-creation-logo.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-home-page-with-navigation-links-to-about-blog-and-contact-us-sections",
+      "title": "Create a Home page with navigation links to About, Blog, and Contact Us sections",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-page-with-information-about-crosio-work",
+      "title": "Create an About page with information about Crosio Work",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-blog-page-with-blog-post-listings-or-content-area",
+      "title": "Create a Blog page with blog post listings or content area",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-us-page-with-contact-information-or-form",
+      "title": "Create a Contact Us page with contact information or form",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-navigation-so-that-clicking-any-section-link-opens-the-target-page-in-a-new-browser-window-or-tab",
+      "title": "Implement navigation so that clicking any section link opens the target page in a new browser window or tab",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-design-theme-across-all-pages-with-professional-styling-consistent-typography-and-a-modern-color-palette-that-avoids-blue-and-purple-tones",
+      "title": "Apply a cohesive visual design theme across all pages with professional styling, consistent typography, and a modern color palette that avoids blue and purple tones",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-design-by-zm-tech-credit-to-the-footer-component",
+      "title": "Add 'Design by ZM Tech' credit to the footer component",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-address-alli-chamber-4th-floor-dahod-gujarat-to-the-contact-us-page",
+      "title": "Add address 'ALLI CHAMBER 4TH FLOOR DAHOD GUJARAT' to the Contact Us page",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-mobile-number-7718932123-to-the-contact-us-page",
+      "title": "Add mobile number '7718932123' to the Contact Us page",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-email-address-zehraghadiyali-gmail-com-to-the-contact-us-page",
+      "title": "Add email address 'ZEHRAGHADIYALI@GMAIL.COM' to the Contact Us page",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-home-page-for-zahra-creation-crochet-business-with-1-a-full-width-hero-section-featuring-a-crochet-themed-background-image-welcome-text-welcome-to-zahra-creation-and-tagline-handmade-crochet-with-love-care-with-a-cta-button-2-a-featured-products-section-displaying-3-4-crochet-items-with-placeholder-images-and-product-names-3-a-why-choose-us-section-with-cards-for-handmade-quality-premium-yarn-and-custom-orders",
+      "title": "Redesign the Home page for 'Zahra Creation' crochet business with: (1) a full-width hero section featuring a crochet-themed background image, welcome text 'Welcome to Zahra Creation', and tagline 'Handmade Crochet with Love & Care' with a CTA button; (2) a Featured Products section displaying 3–4 crochet items with placeholder images and product names; (3) a 'Why Choose Us' section with cards for handmade quality, premium yarn, and custom orders.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-about-page-to-tell-the-story-of-zahra-creation-include-a-narrative-about-how-it-started-as-a-passion-project-a-founder-crafter-profile-section-a-values-section-sustainability-craftsmanship-love-for-details-and-a-step-by-step-our-process-section-describing-how-crochet-items-are-created",
+      "title": "Redesign the About page to tell the story of Zahra Creation: include a narrative about how it started as a passion project, a founder/crafter profile section, a values section (sustainability, craftsmanship, love for details), and a step-by-step 'Our Process' section describing how crochet items are created.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-blog-page-with-a-responsive-grid-layout-displaying-at-least-3-blog-post-cards-each-card-must-show-a-cover-image-placeholder-a-publish-date-a-category-or-tag-the-post-title-and-a-short-excerpt-include-these-sample-posts-beginner-s-guide-to-crochet-stitches-how-to-care-for-your-handmade-crochet-items-behind-the-scenes-creating-a-custom-order",
+      "title": "Redesign the Blog page with a responsive grid layout displaying at least 3 blog post cards. Each card must show: a cover image placeholder, a publish date, a category or tag, the post title, and a short excerpt. Include these sample posts: 'Beginner's Guide to Crochet Stitches', 'How to Care for Your Handmade Crochet Items', 'Behind the Scenes: Creating a Custom Order'.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-contact-us-page-to-include-1-a-contact-form-with-name-email-and-message-fields-2-contact-info-showing-email-hello-zahracreation-com-existing-address-alli-chamber-4th-floor-dahod-gujarat-and-phone-7718932123-3-social-media-icon-links-for-instagram-pinterest-and-facebook-4-a-faq-section-covering-shipping-custom-orders-and-care-instructions",
+      "title": "Redesign the Contact Us page to include: (1) a contact form with Name, Email, and Message fields; (2) contact info showing email hello@zahracreation.com, existing address 'ALLI CHAMBER 4TH FLOOR DAHOD GUJARAT', and phone '7718932123'; (3) social media icon links for Instagram, Pinterest, and Facebook; (4) a FAQ section covering shipping, custom orders, and care instructions.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-feminine-warm-handmade-visual-theme-across-all-pages-use-a-soft-color-palette-of-cream-blush-pink-and-sage-green-load-google-fonts-playfair-display-for-headings-and-montserrat-for-body-text-add-a-subtle-crochet-texture-or-dot-lace-pattern-as-a-background-motif-ensure-the-design-is-fully-responsive-on-mobile-and-desktop",
+      "title": "Apply a cohesive feminine, warm, handmade visual theme across all pages: use a soft color palette of cream, blush pink, and sage green; load Google Fonts 'Playfair Display' for headings and 'Montserrat' for body text; add a subtle crochet-texture or dot/lace pattern as a background motif; ensure the design is fully responsive on mobile and desktop.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-photo-gallery-page-or-section-accessible-from-the-navigation-displaying-handmade-crochet-work-images-in-a-responsive-masonry-or-grid-layout-each-image-should-be-clickable-to-open-a-larger-lightbox-modal-view-use-generated-crochet-product-images-as-the-gallery-content",
+      "title": "Add a photo gallery page or section (accessible from the navigation) displaying handmade crochet work images in a responsive masonry or grid layout. Each image should be clickable to open a larger lightbox/modal view. Use generated crochet product images as the gallery content.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-custom-orders-request-form-section-to-the-contact-us-page-or-as-a-dedicated-section-accessible-from-navigation-the-form-must-include-fields-for-name-email-phone-number-item-type-e-g-bag-hat-amigurumi-preferred-color-yarn-size-or-dimensions-quantity-deadline-delivery-date-and-additional-notes-on-submission-display-a-success-confirmation-message-style-the-form-consistently-with-the-existing-feminine-cream-blush-sage-green-theme",
+      "title": "Add a Custom Orders Request Form section to the Contact Us page (or as a dedicated section accessible from navigation). The form must include fields for: Name, Email, Phone Number, Item Type (e.g. bag, hat, amigurumi), Preferred Color/Yarn, Size or Dimensions, Quantity, Deadline/Delivery Date, and Additional Notes. On submission, display a success confirmation message. Style the form consistently with the existing feminine cream/blush/sage green theme.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-instagram-feed-section-to-the-home-page-that-displays-a-static-grid-of-placeholder-instagram-style-post-cards-at-least-6-cards-representing-recent-crochet-posts-from-zahracreation-each-card-should-show-a-crochet-product-image-a-short-caption-and-a-like-comment-count-placeholder-include-a-follow-us-on-instagram-cta-button-linking-to-instagram-style-consistently-with-the-site-s-feminine-warm-theme",
+      "title": "Add an Instagram Feed section to the Home page that displays a static grid of placeholder Instagram-style post cards (at least 6 cards) representing recent crochet posts from @zahracreation. Each card should show a crochet product image, a short caption, and a like/comment count placeholder. Include a 'Follow us on Instagram' CTA button linking to Instagram. Style consistently with the site's feminine warm theme.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-instagram-links-and-references-across-the-entire-site-navigation-footer-home-page-instagram-feed-section-contact-us-page-social-links-to-use-the-handle-zahra-creation-7-linking-to-https-www-instagram-com-zahra-creation-7-ensure-every-instagram-icon-button-cta-consistently-points-to-this-url",
+      "title": "Update all Instagram links and references across the entire site (Navigation, Footer, Home page Instagram feed section, Contact Us page social links) to use the handle 'ZAHRA_CREATION_7' (linking to https://www.instagram.com/zahra_creation_7). Ensure every Instagram icon/button/CTA consistently points to this URL.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-full-blog-post-detail-pages-each-blog-post-card-on-the-blog-listing-page-has-a-read-more-button-that-navigates-to-a-dedicated-blog-post-detail-page-e-g-blog-postid-in-the-same-tab-the-detail-page-must-display-the-full-article-content-title-cover-image-publish-date-category-tag-author-and-full-body-text-for-each-of-the-three-existing-posts-beginner-s-guide-to-crochet-stitches-how-to-care-for-your-handmade-crochet-items-and-behind-the-scenes-creating-a-custom-order-include-a-back-button-to-return-to-the-blog-listing-style-consistently-with-the-existing-feminine-cream-blush-sage-green-theme",
+      "title": "Implement full blog post detail pages. Each blog post card on the Blog listing page has a 'Read More' button that navigates to a dedicated blog post detail page (e.g. /blog/:postId) in the same tab. The detail page must display the full article content (title, cover image, publish date, category/tag, author, and full body text) for each of the three existing posts: 'Beginner's Guide to Crochet Stitches', 'How to Care for Your Handmade Crochet Items', and 'Behind the Scenes: Creating a Custom Order'. Include a back button to return to the Blog listing. Style consistently with the existing feminine cream/blush/sage green theme.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-visitor-stats-section-to-the-home-page-positioned-above-the-footer-that-displays-two-counters-1-total-website-visitors-tracks-and-displays-the-cumulative-count-of-site-visits-stored-in-the-backend-incremented-by-one-on-each-page-load-2-satisfied-customers-displays-a-static-or-admin-configurable-count-of-satisfied-customers-both-counters-should-animate-count-up-effect-when-scrolled-into-view-and-be-styled-consistently-with-the-site-s-feminine-cream-blush-sage-green-theme-using-large-decorative-numbers-icons-and-labels",
+      "title": "Add a 'Visitor Stats' section to the Home page (positioned above the footer) that displays two counters: (1) Total Website Visitors — tracks and displays the cumulative count of site visits stored in the backend, incremented by one on each page load; (2) Satisfied Customers — displays a static or admin-configurable count of satisfied customers. Both counters should animate (count-up effect) when scrolled into view and be styled consistently with the site's feminine cream/blush/sage green theme using large decorative numbers, icons, and labels.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-floating-whatsapp-chat-button-to-the-site-that-is-visible-on-all-pages-the-button-should-be-fixed-to-the-bottom-right-corner-of-the-screen-display-the-whatsapp-icon-and-open-a-whatsapp-chat-with-the-business-phone-number-7718932123-when-clicked-using-the-url-https-wa-me-917718932123-include-a-small-tooltip-or-label-chat-with-us-that-appears-on-hover-style-the-button-consistently-with-the-site-s-feminine-cream-blush-sage-green-theme-use-a-sage-green-or-warm-accent-background-with-a-white-icon-ensure-it-does-not-overlap-the-footer-or-other-critical-ui-elements-on-mobile",
+      "title": "Add a floating WhatsApp chat button to the site that is visible on all pages. The button should be fixed to the bottom-right corner of the screen, display the WhatsApp icon, and open a WhatsApp chat with the business phone number '7718932123' when clicked (using the URL https://wa.me/917718932123). Include a small tooltip or label 'Chat with us' that appears on hover. Style the button consistently with the site's feminine cream/blush/sage green theme — use a sage green or warm accent background with a white icon. Ensure it does not overlap the footer or other critical UI elements on mobile.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-whatsapp-chat-button-url-in-frontend-src-components-whatsappbutton-tsx-to-include-a-pre-filled-greeting-message-the-url-should-be-https-wa-me-917718932123-text-hello-20zahra-20creation-20i-20am-20interested-20in-20your-20handmade-20crochet-20items-20could-20you-20please-20help-20me-3f-so-that-when-a-customer-taps-the-button-whatsapp-opens-with-the-greeting-message-already-filled-in",
+      "title": "Update the WhatsApp chat button URL in frontend/src/components/WhatsAppButton.tsx to include a pre-filled greeting message. The URL should be 'https://wa.me/917718932123?text=Hello%20Zahra%20Creation!%20I%20am%20interested%20in%20your%20handmade%20crochet%20items.%20Could%20you%20please%20help%20me%3F' so that when a customer taps the button, WhatsApp opens with the greeting message already filled in.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-in-the-instagram-feed-section-on-the-home-page-frontend-src-pages-home-tsx-replace-all-blank-placeholder-image-slots-in-every-instagram-post-card-with-the-zahra-creation-logo-image-frontend-public-assets-generated-zahra-creation-logo-dim-400x400-png-every-card-must-display-the-logo-instead-of-an-empty-or-broken-image-the-logo-should-be-displayed-as-a-centered-object-contain-image-within-the-card-s-image-area-styled-consistently-with-the-existing-feminine-cream-blush-sage-green-theme",
+      "title": "In the Instagram Feed section on the Home page (frontend/src/pages/Home.tsx), replace all blank/placeholder image slots in every Instagram post card with the Zahra Creation logo image (frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png). Every card must display the logo instead of an empty or broken image. The logo should be displayed as a centered, object-contain image within the card's image area, styled consistently with the existing feminine cream/blush/sage green theme.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-8",
+      "summary": "Hero section with crochet background, welcome text, tagline, featured products, and Why Choose Us section on Home page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "About page with founder story, profile, values, and crochet process",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Blog page with grid layout and 3 sample blog post cards (date, title, excerpt)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Contact page with form, social media icons, FAQ section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Soft color palette (cream, blush pink, sage green), Google Fonts Playfair Display + Montserrat, crochet texture background, responsive design",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add Instagram feed section to the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add a custom orders request form to make it easier for customers to reach out",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Add Instagram handle/ID 'ZAHRA_CREATION_7' to all Instagram links/references across the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Blog page: each blog post card's 'Read More' button opens a dedicated full blog post page where visitors can read the entire article",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Add a website visitor counter section showing total site visits and number of satisfied customers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Add a WhatsApp chat button so customers can reach Zahra Creation directly from the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Set Satisfied Customers counter to 250+ and Visitors counter to 650 in the stats section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Add a pre-filled greeting message to the WhatsApp chat button URL so customers see a welcome message when they tap it",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Update the backend's initial/default satisfied customers count to 250 so that the Visitor Stats section on the Home page displays '250+' for the Satisfied Customers counter.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Seed the backend's visitor count to 650 so that the Total Website Visitors counter on the Home page starts at 650 and continues to increment on each subsequent page load.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Replace blank/placeholder images in the Instagram Feed section on the Home page with the Zahra Creation logo so no card shows an empty image",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Crosio Work Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

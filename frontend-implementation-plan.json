@@ -1,0 +1,24 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace blank images in Instagram Feed with Zahra Creation logo",
+  "requirements": [
+    {
+      "id": "REQ-26",
+      "summary": "Replace all blank/placeholder images in the Instagram Feed section with the Zahra Creation logo, ensuring every post card displays the logo (frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png) in a centered, object-contain style consistent with the site's feminine cream/blush/sage green theme.",
+      "acceptanceCriteria": [
+        "All 6 (or more) Instagram feed post cards on the Home page display the Zahra Creation logo image instead of a blank or broken image.",
+        "No card in the Instagram feed section shows an empty, grey, or placeholder image area.",
+        "The logo is visually contained and centered within each card's image slot.",
+        "The overall card layout and styling remains consistent with the site's feminine cream/blush/sage green theme."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "In the Instagram Feed section, update all Instagram post cards to use the Zahra Creation logo image at frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png instead of any blank or placeholder images. Apply object-contain styling and center the logo within each card's image area. Ensure the image src path is correctly referenced and all cards consistently display the logo with proper aspect ratio preservation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup for Home, About, Blog, BlogPost (detail at /blog/:postId), Contact, and Gallery routes, all wrapped in the Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper that renders Navigation, the page Outlet, Footer, and the new floating WhatsAppButton so it appears globally on every page.",
+  "frontend/src/components/Navigation.tsx": "Responsive sticky navigation header with Zahra Creation branding, active route highlighting using useRouterState, and links for Home, About, Gallery, Blog, and Contact.",
+  "frontend/src/components/Footer.tsx": "Footer component with all Instagram links updated to https://www.instagram.com/zahra_creation_7 with the correct handle in the aria-label.",
+  "frontend/src/pages/Home.tsx": "Home page with hero, featured products, why-choose-us, Instagram feed (all 6 cards now display the Zahra Creation logo via object-contain on a soft cream background), visitor stats, and bottom CTA sections.",
+  "frontend/src/pages/About.tsx": "About page with brand story narrative, founder profile with photo, values section (sustainability, craftsmanship, love for details, quality), and a 5-step crochet creation process timeline.",
+  "frontend/src/pages/Blog.tsx": "Blog listing page with featured post and grid of articles; all Read More / Read Article buttons now navigate to /blog/:postId using TanStack Router Link with post-specific IDs.",
+  "frontend/src/pages/ContactUs.tsx": "Contact page with all Instagram social links updated to https://www.instagram.com/zahra_creation_7 and the handle @zahra_creation_7 displayed in the social media section.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend interaction — useGetStats fetches visitor and customer counts, useRecordVisit is a mutation that increments the visitor counter.",
+  "frontend/src/index.css": "Global styles with a soft feminine OKLCH color palette (cream, blush pink, sage green), Google Fonts imports for Playfair Display and Montserrat, crochet dot pattern and lace divider utility classes, and CSS variables for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Playfair Display/Montserrat font families, custom cream/blush/sage color tokens, bloom shadow, and extended border radii for the Zahra Creation brand.",
+  "frontend/src/pages/Gallery.tsx": "Gallery page displaying 6 crochet images in a responsive 3-column grid with hover overlays, and a full lightbox modal with prev/next navigation, keyboard support, and thumbnail dot indicators.",
+  "frontend/src/components/VisitorStats.tsx": "Animated stats section displaying Total Visitors and Satisfied Customers counters with count-up animation triggered by IntersectionObserver, styled with the cream/blush/sage green theme.",
+  "frontend/src/pages/BlogPost.tsx": "Full blog post detail page that reads the postId route param, renders complete article content (4+ paragraphs) for each of the three blog posts, with Back to Blog navigation and a CTA footer.",
+  "frontend/src/components/WhatsAppButton.tsx": "Floating WhatsApp chat button fixed to the bottom-right corner, linking to wa.me/917718932123 with a pre-filled greeting message (\"Hello Zahra Creation! I am interested in your handmade crochet items. Could you please help me?\"), styled with the site's sage green palette and a \"Chat with us\" tooltip on hover."
+}

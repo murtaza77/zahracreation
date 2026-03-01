@@ -1,0 +1,42 @@
+{
+  "kind": "build_request",
+  "title": "Replace blank images in Instagram Feed with Zahra Creation logo",
+  "projectName": "Zahra Creation",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-26",
+      "text": "In the Instagram Feed section on the Home page (frontend/src/pages/Home.tsx), replace all blank/placeholder image slots in every Instagram post card with the Zahra Creation logo image (frontend/public/assets/generated/zahra-creation-logo.dim_400x400.png). Every card must display the logo instead of an empty or broken image. The logo should be displayed as a centered, object-contain image within the card's image area, styled consistently with the existing feminine cream/blush/sage green theme.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "IN INSTAGRAM FEED KINDLY APPER ALL FEED HAVE ZAHRA CREATION LOGO NOT BE BLANK IMAGE"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 6 (or more) Instagram feed post cards on the Home page display the Zahra Creation logo image instead of a blank or broken image.",
+        "No card in the Instagram feed section shows an empty, grey, or placeholder image area.",
+        "The logo is visually contained and centered within each card's image slot.",
+        "The overall card layout and styling remains consistent with the site's feminine cream/blush/sage green theme."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ or frontend/src/components/ui.",
+    "Do not alter the backend."
+  ],
+  "nonGoals": [
+    "Connecting to a real Instagram API or fetching live posts.",
+    "Changing the caption, like/comment counts, or any other text content of the Instagram feed cards.",
+    "Redesigning the Instagram feed section layout."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Zahra Creation brand logo — elegant script text 'Zahra Creation' on a soft cream background with delicate crochet yarn motif accents in blush pink and sage green (zahra-creation-logo.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}
